@@ -1,8 +1,8 @@
-# Ödev 5 — ADC sıcaklık ölçümü ve UART
+# Ödev 5 — ADC sıcaklık ölçümü ve UART haberleşmesi
 
 ADC0 dahili sıcaklık sensöründen dört örnek alır, ortalama ADC ve sıcaklık değerlerini LCD üzerinde gösterir ve UART ile bilgisayara gönderir.
 
-CCS projesi: [CCS](CCS/)
+[CCS proje dosyaları](CCS/)
 
 Kurulum ve ortak donanım bilgileri için [ana README](../README.md).
 
