@@ -1,8 +1,8 @@
-# Ödev 4 — UART ile LCD saat kontrolü
+# Ödev 4 — UART haberleşmesi ve SharpDevelop arayüzü
 
 UART0, 9600 baud üzerinden saat (#HH:mm:ss) ve metin alır. SharpDevelop Windows Forms uygulaması COM portunu açar, saat ve metin gönderir.
 
-CCS projesi: [CCS](CCS/)
+[CCS proje dosyaları](CCS/)
 
 Kurulum ve ortak donanım bilgileri için [ana README](../README.md).
 
